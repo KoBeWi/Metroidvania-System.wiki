@@ -25,11 +25,14 @@ This section explains the terminology used on this wiki and in the addon itself.
 - Explored Cell: A cell visited by the player that appears normally.
 - Discovered Cell: A cell either mapped or explored.
 
-### Guides
+## Guides
 
 [[Quick Start|Quick-Start]]
 
-Editor Guide
+#### Editor Guide
+
+[[Map Editor|Map-Editor]]
+
 Runtime Guide
 System Template
 Map Theme
