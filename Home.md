@@ -27,7 +27,7 @@ This section explains the terminology used on this wiki and in the addon itself.
 
 ### Guides
 
-[Quick Start](#Quick-Start)
+[[Quick Start|Quick-Start]]
 
 Editor Guide
 Runtime Guide
