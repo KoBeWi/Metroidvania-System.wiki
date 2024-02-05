@@ -1,4 +1,4 @@
-# <img src="../raw/master/Media/Icon.png" width="64" height="64"> wiki
+# <img src="../raw/master/Media/Icon.png" width="64" height="64">
 
 The purpose of this wiki is to provide comprehensive guide on how to use Metroidvania System addon for Godot Engine. For more information about the addon itself, see the [README](https://github.com/KoBeWi/Metroidvania-System#readme).
 
@@ -25,7 +25,8 @@ This section explains the terminology used on this wiki and in the addon itself.
 - Explored Cell: A cell visited by the player that appears normally.
 - Discovered Cell: A cell either mapped or explored.
 
-Quick Start Guide
+[](#quick-start)
+
 Editor Guide
 Runtime Guide
 System Template
