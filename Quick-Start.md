@@ -1,8 +1,8 @@
-#### Starting sample project
+### Starting sample project
 
 To start the sample project, simply unzip it and open `project.godot` in Godot editor. **Do not** run the example project from AssetLib download as it skips some configuration files. It's better to download the ZIP from GitHub. Note that the editor will restart after first launch, because the plugin needs to be properly set up.
 
-#### Creating new project
+### Creating new project
 
 After adding the plugin and enabling it, a file called `MetSysSettings.tres` will appear in your project. It contains settings for the plugin. You can move it to any directory, but you should modify `addons/metroidvania_system/settings_file` *project setting* to point to the new path (make sure to enable Advanced Settings to see it). Next thing to do is edit the settings file and customize all the fields (see [here](#general-settings) for more info). The most important one is `map_root_folder`, which defines where will your map scenes go. This is also the location of your `MapData.txt` file, which stores the world layout.
 
@@ -14,6 +14,6 @@ If you don't want to use the provided scene management system, you can make a cu
 
 These are the basics that allow you to craft the world and move within it. For more information read this manual and/or the documentation.
 
-#### Exporting
+### Exporting
 
 Exporting the project is the same as normally, however remember to include `*.txt` in the include filters of Resources tab. Map data is stored in this format.
