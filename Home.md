@@ -29,15 +29,15 @@ This section explains the terminology used on this wiki and in the addon itself.
 
 [[Quick Start|Quick-Start]]
 
-#### Editor Guide
+### Editor Guide
 
-[[Map Editor|Map-Editor]]
+- [[Map Editor|Map-Editor]]
 
-[[Map Viewer|Map-Viewer]]
+- [[Map Viewer|Map-Viewer]]
 
-[[Manage|Manage]]
+- [[Manage|Manage]]
 
-[[Godot editor integration|Godot-editor-integration]]
+- [[Godot editor integration|Godot-editor-integration]]
 
 #### Runtime Guide
 #### System Template
