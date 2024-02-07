@@ -32,11 +32,14 @@ This section explains the terminology used on this wiki and in the addon itself.
 #### Editor Guide
 
 [[Map Editor|Map-Editor]]
+
 [[Map Viewer|Map-Viewer]]
+
 [[Manage|Manage]]
+
 [[Godot editor integration|Godot-editor-integration]]
 
-Runtime Guide
-System Template
-Map Theme
-Sample Project
+#### Runtime Guide
+#### System Template
+#### Map Theme
+#### Sample Project
