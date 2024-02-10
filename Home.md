@@ -13,23 +13,29 @@ MetSys is an addon and you install it normally - by copying the `addons/Metroidv
 ### Terminology
 
 This section explains the terminology used on this wiki and in the addon itself.
-- Cell: The smallest unit of the game's world, represented by a square or rectangle on the game's map.
-- Map: All of the placed cells, composing the game's world.
-- Coords: Position of a Cell on the map, expressed as Vector3i(x, y, layer). In some cases the layer is omitted.
-- Border: Edge of a cell. There are 2 types of borders:
-	- Wall: Solid border with no holes.
-	- Passage: A border with hole or another feature that signifies passage (e.g. a door).
-- Corner: Connecting point of 2 or more non-parallel borders.
-- Room: A collection of multiple cells enclosed by borders on every side. In game they are tied to a scene.
-- Mapped Cell: An unvisited cell. Usually discovered via a mapping item and appears grayed-out.
-- Explored Cell: A cell visited by the player that appears normally.
-- Discovered Cell: A cell either mapped or explored.
+- **Cell:** The smallest unit of the game's world, represented by a square or rectangle on the game's map.
+- **Map:** All of the placed cells, composing the game's world.
+- **Coords:** Position of a Cell on the map, expressed as Vector3i(x, y, layer). In some cases the layer is omitted.
+- **Border:** Edge of a cell. There are 2 types of borders:
+	- **Wall:** Solid border with no holes.
+	- **Passage:** A border with hole or another feature that signifies passage (e.g. a door).
+- **Corner:** Connecting point of 2 or more non-parallel borders.
+- **Room:** A collection of multiple cells enclosed by borders on every side. In game they are tied to a scene.
+- **Mapped Cell:** An unvisited cell. Usually discovered via a mapping item and appears grayed-out.
+- **Explored Cell:** A cell visited by the player that appears normally.
+- **Discovered Cell:** A cell either mapped or explored.
 
 ## Guides
 
 [[Quick Start|Quick-Start]]
 
 ### Editor Guide
+
+The plugin screen is called Metroidvania System Database and it has 3 tabs: Map Editor, Map Viewer and Manage.
+
+![](Media/EditorDatabase.png)
+
+Map Editor is where you design your world map. Map Viewer provides overview of your map, integration with Godot editor's scenes and collectible statistics. Manage is where you manage themes and run validation. Interacting with the map editor requires no code (aside from one feature).
 
 - [[Map Editor|Map-Editor]]
 
@@ -40,6 +46,12 @@ This section explains the terminology used on this wiki and in the addon itself.
 - [[Godot editor integration|Godot-editor-integration]]
 
 #### Runtime Guide
+
+This section provides information about usage of MetSys features at runtime, i.e. in your game itself.
+
+- [[General information|General-information]]
+- [[Drawing the map|Drawing-the-map]]
+
 #### System Template
 #### Map Theme
 #### Sample Project
