@@ -38,19 +38,18 @@ The plugin screen is called Metroidvania System Database and it has 3 tabs: Map 
 Map Editor is where you design your world map. Map Viewer provides overview of your map, integration with Godot editor's scenes and collectible statistics. Manage is where you manage themes and run validation. Interacting with the map editor requires no code (aside from one feature).
 
 - [[Map Editor|Map-Editor]]
-
 - [[Map Viewer|Map-Viewer]]
-
 - [[Manage|Manage]]
-
-- [[Godot editor integration|Godot-editor-integration]]
+- [[Godot Editor Integration|Godot-editor-integration]]
 
 #### Runtime Guide
 
 This section provides information about usage of MetSys features at runtime, i.e. in your game itself.
 
-- [[General information|General-information]]
-- [[Drawing the map|Drawing-the-map]]
+- [[General Information|General-information]]
+- [[Basic Map Features|Basic-map-features]]
+- [[Dynamic Map Features|Dynamic-map-features]]
+- [[Storable Objects|Storable-objects]]
 
 #### System Template
 #### Map Theme
