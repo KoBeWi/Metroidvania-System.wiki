@@ -4,7 +4,7 @@ The purpose of this wiki is to provide comprehensive guide on how to use Metroid
 
 **This wiki is under construction. I'll update README once it's finished.**
 
-## Getting started
+## Getting Started
 
 MetSys is an addon and you install it normally - by copying the `addons/MetroidvaniaSystem` folder from this repository to the `addons/` directory in your project (create it if it doesn't exists). Once you copy the folder, go to `Project -> Project Settings -> Plugins` and tick the checkbox next to MetSys. Note that when the plugin is enabled for the first time, the editor will restart to properly setup the singleton. Once the plugin is activated, you will see MetSys button at the top of the Godot editor, next to 2D/3D views.
 
@@ -40,16 +40,16 @@ Map Editor is where you design your world map. Map Viewer provides overview of y
 - [[Map Editor|Map-Editor]]
 - [[Map Viewer|Map-Viewer]]
 - [[Manage|Manage]]
-- [[Godot Editor Integration|Godot-editor-integration]]
+- [[Godot Editor Integration|Godot-Editor-Integration]]
 
 #### Runtime Guide
 
 This section provides information about usage of MetSys features at runtime, i.e. in your game itself.
 
-- [[General Information|General-information]]
-- [[Basic Map Features|Basic-map-features]]
-- [[Dynamic Map Features|Dynamic-map-features]]
-- [[Storable Objects|Storable-objects]]
+- [[General Information|General-Information]]
+- [[Basic Map Features|Basic-Map-Features]]
+- [[Dynamic Map Features|Dynamic-Map-Features]]
+- [[Storable Objects|Storable-Objects]]
 
 #### System Template
 #### Map Theme
