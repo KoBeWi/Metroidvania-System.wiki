@@ -4,7 +4,7 @@ Like Map Editor, Map Viewer is divided into sidebar and map view. The top of the
 
 In Map Viewer you can't edit the map, instead it provides a few tools that allows you to navigate your world more easily.
 
-### Scene integration
+## Scene integration
 
 The main feature of Map Viewer is that it's integrated with your map scenes. If you assigned scenes to your rooms, you can open tha assigned scene when clicking the room.
 
@@ -12,7 +12,7 @@ The main feature of Map Viewer is that it's integrated with your map scenes. If 
 
 This works both ways. When you open a scene in the editor, it will be highlighted in the viewer. Hovering over a room will display the assigned scene name. If there is no scene assigned, the coordinate label changes color.
 
-### Collectible statistics
+## Collectible statistics
 
 This feature allows you to locate and display all registered collectibles that you placed on your scenes. The first step is setting up your collectibles, which is done in the Collectible Settings tab.
 

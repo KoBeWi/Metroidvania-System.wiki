@@ -44,7 +44,7 @@ Map Editor is where you design your world map. Map Viewer provides overview of y
 
 #### Runtime Guide
 
-This section provides information about usage of MetSys features at runtime, i.e. in your game itself.
+This section provides information about usage of MetSys features at runtime, i.e. in your game itself. It covers various map features and some runtime-specific systems.
 
 - [[General Information|General-Information]]
 - [[Basic Map Features|Basic-Map-Features]]
@@ -52,5 +52,24 @@ This section provides information about usage of MetSys features at runtime, i.e
 - [[Storable Objects|Storable-Objects]]
 
 #### System Template
+
+System template, located in the `Template` folder, is a collection of prebuilt scripts and scenes that you can reuse in your project. The scripts have documentation available. Using them is optional, but they make MetSys integration easier.
+
+- [[MetSys Game|MetSys-Game]]
+- [[Other Components|Other-Components]]
+
 #### Map Theme
+
+Map theme is a very important element of MetSys (unless you don't use the map drawing component). It defines the appearance of your map. The theme is a custom resource class and it can be changed in the [database settings](#general-settings).
+
+-
+
 #### Sample Project
+
+This section describes the features of the included sample project and where to find them. You can find more details in the code comments.
+
+The project is a little metroidvania game. The target is to collect 6 orbs and reach the ending point. The world is composed of 3 layers and in different rooms it shows various system's capabilities.
+
+**DISCLAIMER:** The sample project is not by any means a legit game. It's full of hacks and questionable solutions. The point is to show an example integration with the MetSys, not how to make a good project. As a Godot contributor would say - TIWAGOS.
+
+-
