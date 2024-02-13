@@ -62,7 +62,8 @@ System template, located in the `Template` folder, is a collection of prebuilt s
 
 Map theme is a very important element of MetSys (unless you don't use the map drawing component). It defines the appearance of your map. The theme is a custom resource class and it can be changed in the [database settings](#general-settings).
 
--
+- [[Theme Properties|Theme-Properties]]
+- [[List of Included Example Themes|List-of-Included-Example-Themes]]
 
 #### Sample Project
 
