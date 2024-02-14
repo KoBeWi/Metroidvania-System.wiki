@@ -1,17 +1,17 @@
 
-Map editor is divided into 2 main sections: map view and sidebar.
+Map editor is divided into 2 main sections: map view (right) and sidebar (left).
 
 ![](Media/EditorMapEditor.png)
 
 Map view is where you interact with your map - draw cells, edit borders, symbols etc. Sidebar contains navigation options, various editing modes and, depending on the mode, some options.
 
-The editor supports undo/redo. <kbd>Ctrl + Z</kbd> is undo, <kbd>Ctrl + Y</kbd>/<kbd>Ctrl + Shift + Z</kbd> is redo. Right now these shortcuts can't be changed.
+The editor supports undo/redo. <kbd>Ctrl + Z</kbd> is undo, <kbd>Ctrl + Y</kbd>/<kbd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></kbd> is redo. Right now these shortcuts can't be changed.
 
 ![](Media/EditorUndo.gif)
 
 ### Navigation
 
-It's important to note that the map is divided into layers. Using them is optional; they can be parallel worlds, interior sub-maps or whatever use-case you come up with. The editor properly displays a single layer, that is all cells, symbols, custom elements etc. Sometimes it's desired to see another layer at the same time, to make parallel rooms and stuff. This is what Preview Layer option is for - it allows to display another layer. It will be translucent and some elements are omitted, but you will see general shape of the layer.
+It's important to note that the map is divided into layers. Using them is optional; they can be parallel worlds, interior sub-maps or whatever use-case you come up with. The editor properly displays a single layer, that is all cells, symbols, custom elements etc. Sometimes it's desired to see another layer at the same time, to make parallel rooms and stuff. This is what Preview Layer option is for - it allows to display another layer. The other layer will be translucent and some elements are omitted, but you will see general shape of the layer.
 
 ![](Media/EditorLayers.gif)
 
