@@ -1,6 +1,6 @@
 In-game map is an important feature of most metroidvania games. MetSys comes with various methods for drawing and manipulating the map.
 
-## Drawing the map
+## Drawing the Map
 
 Usually the in-game map is drawn in form of minimap and a full map on a separate screen. The drawing methods are basic enough to cover any use-case.
 The basic way to draw map is using `MetSys.draw_cell()` method. It takes several arguments:
@@ -29,7 +29,7 @@ If your map theme has enabled shared borders, you need to call `MetSys.draw_shar
 
 Drawing map is a complex operation and might be tricky to use for the first time. But it will draw cells accurately, as defined in the theme, while taking in consideration all symbols and whether the cells are discovered or not. You can draw any cells of your world anywhere on the screen, as the system is very flexible. Note however that it's expensive, so make sure that your map does not redraw unnecessarily (especially when using shared borders). To redraw efficiently, take advantage of `MetSys.map_updated` signal and, in case of a minimap, also `MetSys.cell_changed`.
 
-## Tracking player position
+## Tracking Player Position
 
 Tracking player position allows for automatically discovering cells and changing scenes when player goes out of bounds. Tracking position is performed by using `MetSys.set_player_position()`. The method takes a position relative to the current scene's origin (i.e. top-left corner of the room). Unless your map's root node is offsetted, you can just use player's `global_position`. The method has to be called each frame, after the player has done moving. Example:
 ```GDScript
