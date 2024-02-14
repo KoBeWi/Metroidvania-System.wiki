@@ -5,7 +5,7 @@ Map editor is divided into 2 main sections: map view (right) and sidebar (left).
 
 Map view is where you interact with your map - draw cells, edit borders, symbols etc. Sidebar contains navigation options, various editing modes and, depending on the mode, some options.
 
-The editor supports undo/redo. <kbd>Ctrl + Z</kbd> is undo, <kbd>Ctrl + Y</kbd>/<kbd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></kbd> is redo. Right now these shortcuts can't be changed.
+The editor supports undo/redo. <kbd><kbd>Ctrl</kbd>+<kbd>Z</kbd></kbd> is undo, <kbd><kbd>Ctrl</kbd>+<kbd>Y</kbd></kbd>/<kbd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></kbd> is redo. Right now these shortcuts can't be changed.
 
 ![](Media/EditorUndo.gif)
 
@@ -15,17 +15,17 @@ It's important to note that the map is divided into layers. Using them is option
 
 ![](Media/EditorLayers.gif)
 
-You can change current layer either on the side-bar or using <kbd>Q</kbd>/<kbd>E</kbd> keys (physical). You can pan the map view using Middle Mouse Button; the Recenter View button on the sidebar moves you to (0, 0) in case you get lost (the canvas is infinite). In the top-left corner of the map view you can see the coordinates of the hovered cell.
+You can change current layer either on the side-bar or using <kbd>Q</kbd>/<kbd>E</kbd> keys (physical). You can pan the map view using <kbd>Middle Mouse Button</kbd>; the Recenter View button on the sidebar moves you to `(0, 0)` in case you get lost (the canvas is infinite). In the top-left corner of the map view you can see the coordinates of the hovered cell.
 
 There is also a zoom feature. It's very basic and simply scales the map view, but it's useful if you have high display resolution and find the map too small.
 
 ![](Media/EditorZoom.gif)
 
-You can also zoom using <kbd>Ctrl</kbd> + mouse wheel.
+You can also zoom using <kbd><kbd>Ctrl</kbd>+<kbd>Mouse Wheel</kbd></kbd>.
 
 ### Room Layout mode
 
-This is the most basic mode and allows you to draw rooms. The rooms are drawn using rectangle tool. Use Left Mouse Button to draw a room and Right Mouse Button to erase. If you draw a rectangle that overlaps another room, they will be merged.
+This is the most basic mode and allows you to draw rooms. The rooms are drawn using rectangle tool. Use <kbd>Left Mouse Button</kbd> to draw a room and <kbd>Right Mouse Button</kbd> to erase. If you draw a rectangle that overlaps another room, they will be merged.
 
 ![](Media/EditorRoomLayout.gif)
 
@@ -37,13 +37,13 @@ You can rearrange rooms by holding Shift and drag and dropping them. You can't d
 
 ### Cell Color mode
 
-This mode allows overriding the default cell color. Use LMB to assign the color, RMB to clear it (so default will be used). You can pick the color using the color picker on the sidebar or by Ctrl+Clicking a colored cell. You can also color the whole room at once by holding Shift.
+This mode allows overriding the default cell color. Use <kbd>LMB</kbd> to assign the color, <kbd>RMB</kbd> to clear it (so default will be used). You can pick the color using the color picker on the sidebar or by <kbd>Ctrl</kbd>+Clicking a colored cell. You can also color the whole room at once by holding Shift.
 
 ![](Media/EditorCellColor.gif)
 
 ### Cell Symbol mode
 
-Mode that allows drawing cell symbols. A symbol may represent a save point, teleport, treasure, anything. Symbols need to be registered in the [theme](#map-theme) first, then you can select one from the list on the sidebar or by Ctrl+Clicking a cell with a symbol. Use LMB to draw symbol, RMB to remove. A cell may have only a single symbol.
+Mode that allows drawing cell symbols. A symbol may represent a save point, teleport, treasure, anything. Symbols need to be registered in the [theme](#map-theme) first, then you can select one from the list on the sidebar or by <kbd>Ctrl</kbd>+Clicking a cell with a symbol. Use <kbd>LMB</kbd> to draw symbol, <kbd>RMB</kbd> to remove. A cell may have only a single symbol.
 
 ![](Media/EditorCellSymbol.gif)
 
