@@ -57,7 +57,7 @@ Mode that allows assigning groups to cells. Select group ID on the sidebar, use 
 
 ## Border Type mode
 
-Mode that allows changing room's borders. There are 2 default border types: wall and passage. More border types can be registered in the [[theme|Theme-Properties#Borders]]. They can be doors, special barriers or narrow passages, anything. A cell's edge will be highlighted when hovering near it with the cursor. You can pick a border type from the sidebar list or by <kbd>Ctrl</kbd>+Clicking a border. Draw borders using <kbd>LMB</kbd>, remove (reset to wall) with <kbd>RMB</kbd>. You can hold and drag to draw multiple borders; useful when you want to draw them at both sides of an edge. Also holding <kbd>Shift</kbd> will set the borders for the whole room.
+Mode that allows changing room's borders. There are 2 default border types: wall and passage. More border types can be registered in the [[theme|Theme-Properties#Border-Textures]]. They can be doors, special barriers or narrow passages, anything. A cell's edge will be highlighted when hovering near it with the cursor. You can pick a border type from the sidebar list or by <kbd>Ctrl</kbd>+Clicking a border. Draw borders using <kbd>LMB</kbd>, remove (reset to wall) with <kbd>RMB</kbd>. You can hold and drag to draw multiple borders; useful when you want to draw them at both sides of an edge. Also holding <kbd>Shift</kbd> will set the borders for the whole room.
 
 ![](Media/EditorBorderType.gif)
 
@@ -85,7 +85,7 @@ Clicking it will open a dialog similar to Godot's own scene creation dialog:
 
 ![](Media/EditorNewDialog.png)
 
-You can configure scene name and root node name here (by default the root is called Map). The created scene is always Node2D, and a [[RoomInstance|Godot-Editor-Integration#Room-Instance-(editor)]] is added automatically.
+You can configure scene name and root node name here (by default the root is called Map). The created scene is always Node2D, and a [[RoomInstance|Godot-Editor-Integration#room-instance-editor]] is added automatically.
 
 By default the scenes are assigned by "room name", i.e. scene path relative to map root folder, but MetSys supports scene assign via UID. Using UID allows to rename and move the scene file without breaking references and it's transparent to the user for the most part. To assign UID, simply enable this checkbox:
 
