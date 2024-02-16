@@ -1,3 +1,4 @@
+[[Home|Home]]
 [[Quick Start|Quick-Start]]
 
 ### Editor Guide
