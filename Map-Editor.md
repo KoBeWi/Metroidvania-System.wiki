@@ -41,7 +41,7 @@ Mode that allows overriding the default cell color. Use <kbd>LMB</kbd> to assign
 
 ![](Media/EditorCellColor.gif)
 
-## Cell Symbol mode
+## Cell Symbol Mode
 
 Mode that allows drawing cell symbols. A symbol may represent a save point, teleport, treasure, anything. Symbols need to be registered in the [[theme|Theme-Properties#Symbols]] first, then you can select one from the list on the sidebar or by <kbd>Ctrl</kbd>+Clicking a cell with a symbol. Use <kbd>LMB</kbd> to draw symbol, <kbd>RMB</kbd> to remove. A cell may have only a single symbol.
 
@@ -49,25 +49,25 @@ Mode that allows drawing cell symbols. A symbol may represent a save point, tele
 
 Symbols are more useful at runtime. They can be [[assigned dynamically and automatically|Basic-Map-Features#Markers]].
 
-## Cell Group mode
+## Cell Group Mode
 
 Mode that allows assigning groups to cells. Select group ID on the sidebar, use <kbd>LMB</kbd> to assign selected group and <kbd>RMB</kbd> to unassign. Holding <kbd>Shift</kbd> will add or remove group to the whole room. Cell groups are a mean to operate on multiple cells at once. The most common use case are [[maps items that discover a portion of the world map|Basic-Map-Features#Discovering]]. A cell may belong to any number of groups.
 
 ![](Media/EditorCellGroup.gif)
 
-## Border Type mode
+## Border Type Mode
 
 Mode that allows changing room's borders. There are 2 default border types: wall and passage. More border types can be registered in the [[theme|Theme-Properties#Border-Textures]]. They can be doors, special barriers or narrow passages, anything. A cell's edge will be highlighted when hovering near it with the cursor. You can pick a border type from the sidebar list or by <kbd>Ctrl</kbd>+Clicking a border. Draw borders using <kbd>LMB</kbd>, remove (reset to wall) with <kbd>RMB</kbd>. You can hold and drag to draw multiple borders; useful when you want to draw them at both sides of an edge. Also holding <kbd>Shift</kbd> will set the borders for the whole room.
 
 ![](Media/EditorBorderType.gif)
 
-## Border Color mode
+## Border Color Mode
 
 Border colors can be changed separately from the cell color. The process is the same - use picker or <kbd>Ctrl</kbd> to select color, use <kbd>LMB</kbd>/<kbd>RMB</kbd> to draw/remove color, hold <kbd>Shift</kbd> to set color for all borders in a room.
 
 ![](Media/EditorBorderColor.gif)
 
-## Scene Assign mode
+## Scene Assign Mode
 
 This mode allows to assign scenes to rooms on the map. The scenes are used in the editor in the Map Viewer and at runtime for room transitions. MetSys will automatically detect enclosed rooms; click one to open a file dialog that lets you choose a scene. Only scenes from the [[designated scene directory|Manage#General-Settings]] can be selected. Rooms with scenes assigned are highlighted and hovering them will display the assigned scene name in the top-left.
 
@@ -97,7 +97,7 @@ When a scene has UID assigned, it will display differently in the tooltip:
 
 Each scene can be assigned to a single room only. When a scene is already assigned to a room and you try to assign it to another one, the previous room assignment will be removed.
 
-## Custom Elements mode
+## Custom Elements Mode
 
 In this mode you can draw custom elements, like special multi-cell markers, elevators, map labels, anything. They need to be first [[defined in the main config|Manage#General-Settings]]. Elements in the editor are drawn as rectangles, but they occupy only their top-left cell. Use <kbd>LMB</kbd> to draw an element and <kbd>RMB</kbd> on its origin cell to erase it. You can provide a custom String data that will be passed to the draw callback of the element.
 
