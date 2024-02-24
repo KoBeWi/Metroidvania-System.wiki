@@ -10,7 +10,7 @@ The basic way to draw map is using `MetSys.draw_cell()` method. It takes several
 - `canvas_item`: The CanvasItem that will do the drawing (e.g. your minimap panel).
 - `offset`: Drawing offset of the cell, in map coordinates. E.g. `(1, 1)` will offset cell the cell by `MetSyS.CELL_SIZE` (size of a map cell in pixels).
 - `coords`: Coordinates of map cell to be drawn. Usually `offset` and `coords` need to be somewhat in sync.
-- `skip_empty` (optional): If `true`, empty cell texture as defined in [[Map Theme|Map-Theme#Theme-Properties]] will not be drawn. Has no effect if empty texture is not set.
+- `skip_empty` (optional): If `true`, empty cell texture as defined in [[Map Theme|Theme-Properties]] will not be drawn. Has no effect if empty texture is not set.
 - `use_save_data` (optional): If `true`, runtime save data will be used to draw the rooms (i.e. discovered cells, overrides etc.).
 
 Example call for drawing a 3x3 minimap would be:
