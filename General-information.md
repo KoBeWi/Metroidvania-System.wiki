@@ -23,7 +23,7 @@ List of classes/scripts with documentation for this guide:
 
 To read them press F1 and search for the relevant script. If a script does not appear in help search, it might be an engine cache issue. You can fix it by going to the script and re-saving it.
 
-## Saving and loading MetSys runtime data
+## Saving and Loading MetSys Runtime Data
 
 > [!NOTE]
 > This feature is covered by [[Save Manager component|Other-Components#Save-Manager]] of the project template.
@@ -41,7 +41,7 @@ To restore the data use `MetSys.set_save_data()`, passing the saved Dictionary. 
 
 When starting a new game session you should always call `MetSys.reset_state()` and `MetSys.set_save_data()`. The former will reset the singleton to make sure the player position and other variables are properly cleared. The latter will initialize the save data; you should always call it if you want to use save data, as otherwise the data is `null`.
 
-## Room instance (runtime)
+## Room Instance (runtime)
 
 The currently active [[RoomInstance|Godot-Editor-Integration#room-instance-editor]] node can be accessed at runtime using `MetSys.get_current_room_instance()`. It grants access to a few useful methods:
 - `adjust_camera_limits(camera: Camera2D)`: Adjusts limit properties of the given camera to be within the room's boundaries.
