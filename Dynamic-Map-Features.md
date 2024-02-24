@@ -1,6 +1,6 @@
 MetSys provides 2 ways of modifying the map data at runtime. You can modify existing cells or add new ones.
 
-### Cell overrides
+## Cell overrides
 
 Cell overrides allow for runtime modifications of the map. You can change any room's property, i.e. color, borders or default symbol and even the assigned scene. Typical use-cases are opening passages when destroying walls, marking hazardous rooms based on current upgrades or changing a room to a "destroyed" version (e.g. when SA-X visits it).
 
@@ -13,7 +13,7 @@ To override a cell, you can call `MetSys.get_cell_override()`. The method takes 
 
 Override can be deleted with `MetSys.remove_cell_override()`, which takes override's coords. The override does not need to exist, so the method is safe to call (unless the cell itself does not exist). Modifying and removing overrides will emit `MetSys.map_updated` signal.
 
-### Map Builder
+## Map Builder
 
 Map Builder is a tool to create custom rooms at runtime. It's intended for procedurally generated maps. You can obtain a MapBuilder object using `MetSys.get_map_builder()`. The Map Builder is a very simple class. It has 2 methods: `create_cell()` and `update_map()`. `create_cell()` takes coordinates of the new cell and will return CellOverride object, the same as when overriding rooms. You can customize the cell by customizing the received override object. `update_map()` will cause MetSys to emit the `map_updated` signal (overrides from custom cells don't do it automatically). Call it when you have finished generating the desired layout.
 
