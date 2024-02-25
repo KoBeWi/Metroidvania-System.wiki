@@ -32,7 +32,7 @@ Note that all border textures should be grayscale, preferably white, because the
 
 - **Wall:** The texture used for a wall, i.e. the default impassable border. The texture is facing east (right), so it should be thin line with the same height as the center texture. Don't make it too thick, to prevent overlaps.
 - **Passage:** The default texture used for passage, i.e. passable border. Same rules as above.
-- **Separator:** Optional. The texture used to draw fake border between cells. It draws inside rooms and separates them into grid. If the height is lower than center texture's, the separator will be centered. It's recommended to make it least prominent possible, otherwise it might hurt map readability and cause confusion.
+- **Separator:** Optional. The texture used to draw fake border between cells. It draws inside rooms and separates them into grid. If the height is lower than center texture's, the separator will be centered. Unlike other textures, the separator is not modulated - it always has the original color. It's recommended to make it least prominent possible, otherwise it might hurt map readability and cause confusion.
 - **Borders:** A set of alternate borders that can be set in addition to the default wall and passage. They can be anything; usually used for doors, barriers etc.
 
 If your theme has rectangle shape (as determined by the center texture), the above border properties are instead split into vertical and horizontal variants.
@@ -44,8 +44,8 @@ If your theme has rectangle shape (as determined by the center texture), the abo
 
 Corners draw at the connection point of borders and will overlap the border textures. They can't be colored explicitly, instead their color is average color of the adjacent borders.
 
-- **Outer Corner:** The texture that draws at the outer bounds of the room.
-- **Inner Corner:** This texture only appears in concave (non-rectangle) rooms and draws at the corners inside the room.
+- **Outer Corner:** The texture that draws at the outer bounds of the room, oriented to bottom-right.
+- **Inner Corner:** This texture only appears in concave (non-rectangle) rooms and draws at the corners inside the room, oriented to bottom-right.
 
 When using shared borders mode, the above corner textures are instead replaced by this set. The coloring rules are a bit different - if multiple borders meet at the same corner, the resulting color will favor custom colors instead of the default one. You can assign a single texture to all corners, which will simplify the drawing rules.
 
