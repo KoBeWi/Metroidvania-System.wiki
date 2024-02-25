@@ -5,7 +5,7 @@ Aside from MetSysGame, the template provides some misc scripts and scenes.
 Saves and loads game data. Automatically includes MetSys save data and allows to load custom Resources in a safe way. To use the manager, you need to instantiate the script directly using `new()` (it's located in `Template/Scripts/SaveManager.gd` inside addon's folder). You can store data using `manager.set_data(field, value)`, which will store the value in the internal Dictionary under the given key. You can store a custom Resource using `manager.store_resource(res, field)`. It will store Resource's properties as Dictionary, so it avoids the usual security risk. The field is optional, if you don't provide it, the Resource's properties will be merged with other data in the Dictionary (not recommended when storing multiple resources). To save the data, use `manager.save_as_text(path)` or `manager.save_as_binary(path)`.
 
 ```GDscript
-const SaveManager = preload(res://addons/MetroidvaniaSystem/Template/Scripts/SaveManager.gd")
+const SaveManager = preload("res://addons/MetroidvaniaSystem/Template/Scripts/SaveManager.gd")
 
 func save():
     var saver := SaveManager.new()
