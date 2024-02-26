@@ -11,6 +11,7 @@ The theme has a long list of properties, divided into sections.
 	- **Outline** - If disabled, room walls will not be drawn.
 	- **Borders** - If disabled, walls will be drawn instead of passages.
 	- **Symbol** - If disabled, symbols will not be visible.
+- **Separator Mode:** Defines how separator textures are drawn, when available. Has no effect in shared borders mode. It has 2 parity sub-modes and 2 rule modes. Single parity mode makes the separator drawn only on right and bottom side of the cell. In Double parity mode, the separator is drawn on all sides, which might make it appear too thick. In Empty rule mode the separators are drawn only when there is no border between cells. In Full mode, separators will be drawn together with non-wall borders (so they will also appear in passages etc.). Default is Full Single.
 - **Use Shared Borders:** If enabled, borders will be shared between adjacent cells (i.e. placed at the middle of the edge between cells). Otherwise borders are drawn fully inside the cells. This option makes drawing the map more expensive in terms of performance.
 
 ## Colors
@@ -32,7 +33,7 @@ Note that all border textures should be grayscale, preferably white, because the
 
 - **Wall:** The texture used for a wall, i.e. the default impassable border. The texture is facing east (right), so it should be thin line with the same height as the center texture. Don't make it too thick, to prevent overlaps.
 - **Passage:** The default texture used for passage, i.e. passable border. Same rules as above.
-- **Separator:** Optional. The texture used to draw fake border between cells. It draws inside rooms and separates them into grid. If the height is lower than center texture's, the separator will be centered. Unlike other textures, the separator is not modulated - it always has the original color. It's recommended to make it least prominent possible, otherwise it might hurt map readability and cause confusion.
+- **Separator:** Optional. The texture used to draw fake border between cells (based on Separator Mode). It draws inside rooms and separates them into grid. If the height is lower than center texture's, the separator will be centered. Unlike other textures, the separator is not modulated - it always has the original color. It's recommended to make it least prominent possible, otherwise it might hurt map readability and cause confusion.
 - **Borders:** A set of alternate borders that can be set in addition to the default wall and passage. They can be anything; usually used for doors, barriers etc.
 
 If your theme has rectangle shape (as determined by the center texture), the above border properties are instead split into vertical and horizontal variants.
