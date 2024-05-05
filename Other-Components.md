@@ -28,6 +28,6 @@ If you can't deal with files (e.g. due to using some cloud system or other servi
 
 ## Minimap
 
-A Control-based node that draws part of the map. Comes with a few properties that allow automatic position tracking, specifying the center point and layer. `area` property specifies the size of minimap, in cells. Odd values recommended, so that center is clearly defined. It can be used both as minimap or for use in a map screen. Note that the minimap does not draw player position, you need to add it yourself.
+A Control-based node that draws part of the map. Comes with a few properties that allow automatic position tracking, displaying player location, specifying the center point and layer. `area` property specifies the size of minimap, in cells. Odd values recommended, so that center is clearly defined. It can be used both as minimap or for use in a map screen.
 
 Instantiate the minimap from `Template/Nodes/Minimap.tscn` inside the addon's folder.
