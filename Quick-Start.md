@@ -1,6 +1,6 @@
 ## Starting sample project
 
-To start the sample project, simply unzip it and open `project.godot` in Godot editor. **Do not** run the example project from the AssetLib download as it skips some configuration files. It's better to download the ZIP from GitHub. Note that the editor will restart after the first launch, because the plugin needs to be properly set up.
+To start the sample project, simply unzip it and open `project.godot` in Godot editor. **Do not** run the example project from the AssetLib download as it skips some configuration files. It's better to download the ZIP from GitHub and run it directly. Do not copy it to a new empty project either; sample project is already runnable on its own. Note that the editor will restart after the first launch, because the plugin needs to be properly set up.
 
 ## Creating new project
 
