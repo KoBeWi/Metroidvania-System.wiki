@@ -56,6 +56,12 @@ System template, located in the `Template` folder, is a collection of prebuilt s
 - [[MetSys Game|MetSys-Game]]
 - [[Other Components|Other-Components]]
 
+#### Extensions
+
+Extensions, located in the `Extensions` folder, are special sub-systems that modify MetSys in irreversible way. These features can't be optional. To use them, you need to copy the contents of an extension folder to the root Metroidvania System directory and replace all files. E.g. if you download MetSys .zip file from GitHub and unpack it to MetSys directory (so that `project.godot` is in that directory), the files from an exension should be unpacked in the MetSys folder. There is currently only 1 extension.
+
+- [[Modern Map|Modern-Map]]
+
 #### Map Theme
 
 Map Theme defines the appearance of your map. The theme is a custom resource class and it can be changed in the [[database settings|Manage#general-settings]].

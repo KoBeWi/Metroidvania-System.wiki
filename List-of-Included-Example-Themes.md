@@ -11,10 +11,16 @@ Inspired by Castlevania: Aria of Sorrow. Simple blue squares with white, shared 
 
 Inspired by Bloodstained: Ritual of the Night. Rectangular light-blue cells with shared borders and normal room connections (i.e. hole-like). Also no symbols. Player location is a stylized dot showing exact location and passages show normally in mapped rooms.
 
+## EM
+![](Media/ThemeEM.png)
+
+Inspired by ENDER MAGNOLIA: Bloom in the Mist. Note that this theme is intended to be used with [[Modern Map  extension|Modern-Map]]. Cells in this theme are notably big and rectangular. By default they don't support any custom borders or even passage. The walls can be colored. There are no symbols. Player location is a dot with outer outline. Mapped display is the same, except borders are dark.
+
 ## Exquisite
 ![](Media/ThemeExquisite.png)
 
 Original (and default) theme created for MetSys. Rectangular cells, customizes every available element of the theme to look fancy. Has a few random symbols. Player location is a rotating symbol that shows exact position. Symbols appear in mapped rooms, but not passages.
+
 ## MF
 ![](Media/ThemeMF.png)
 

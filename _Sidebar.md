@@ -21,6 +21,10 @@
 - [[MetSys Game|MetSys-Game]]
 - [[Other Components|Other-Components]]
 
+#### Extensions
+
+- [[Modern Map|Modern-Map]]
+
 #### Map Theme
 
 - [[Theme Properties|Theme-Properties]]
