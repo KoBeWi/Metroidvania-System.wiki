@@ -39,6 +39,13 @@ FogOfMystery.fom.pre_new_room(target_map)
 ```
 This is required when teleporting to rooms by loading the map directly. This might be improved in the future, but for now you have to manually let the system update.
 
+The Dice Room is gone and so are procedural rooms. Displaying them properly would require dynamic overlay generation (which is possible though, as the generator script takes less than a second to run), and perfectly, some way to share overlays if rooms are the same.
+
 From less important changes, the full map available in-game under M key is enhanced. It now displays whole world and can be scrolled (as opposed to moving the character in the background). For this to work, the map uses `MiniMap.gd` as base and is big enough to display everything. Instead of following the character, it's manually positioned when you open it. Refer to FullMap script in Map node in `Game.tscn` for implementation details. The minimap is also slightly altered; it has a background panel.
 
+
 From least important changes, the "delta vector" feature is gone.
+
+## Limitations
+
+As mentioned before, the system requires that you setup a custom element for each room and explicitly tell the system when player is teleporting. Also there are no symbols. While it's possible to use the default symbols, they will display in the center of the cells, which is not ideal. Pefectly the symbols should display at the object position in the cell, with support for multiple symbols per cell. This might be improved in the future.
