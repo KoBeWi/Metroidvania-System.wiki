@@ -1,6 +1,6 @@
 Modern Map extension takes inspiration from modern metroidvania titles like Ori and GRIME. It changes the map to be discovered per-pixel like in these games and cells can display detailed room previews instead of plain color/patterns. The system is specifically inspired by ENDER MAGNOLIA: Bloom in the Mist, which features a detailed map, but embeds it into confined rectanglular rooms. This allowed to integrate it into the existing grid-based system.
 
-See [[extensions section|Extensions]] for instructions on how to install it.
+See [[extensions section|Home#Extensions]] for instructions on how to install it.
 
 ## Features
 
