@@ -9,9 +9,11 @@ Selecting "General Settings" option will open the MetSys settings file in the in
 ![](Media/ManageSettings.png)
 
 General Settings are a configuration file for MetSys plugin in your project.
-- **Theme:** the map theme of your project. It determines how map cells are drawn. See [[Map Theme section|Theme-Properties]] for more details.
-- **Map Root Folder:** the location of your world's scenes (see [[scene assign||Map-Editor#Scene-Assign-Mode]]). All scenes you want to assign to your rooms need to be inside this directory or its subdirectories. `MapData.txt`, which stores the map information, is also located in this folder.
+- **Theme:** The map theme of your project. It determines how map cells are drawn. See [[Map Theme section|Theme-Properties]] for more details.
+- **Map Root Folder:** The location of your world's scenes (see [[scene assign||Map-Editor#Scene-Assign-Mode]]). All scenes you want to assign to your rooms need to be inside this directory or its subdirectories. `MapData.txt`, which stores the map information, is also located in this folder.
+- **Scene Template:** Scene created when using Create New Scene button in [[Scene Assign Mode|Map_editor#Scene-Assign-Mode]]. If empty, a default scene with Room Instance node will be created. You can use it to customize new map scenes for your project needs.
 - **In Game Cell Size:** The size of one cell of a room as it appears in game (not on map). It affects how [[exact player position|Basic-Map-Features#Tracking-Player-Position]] is displayed on map and also affects camera bounds (if adjusted).
+- **Discover Whole Rooms:** If enabled, when entering a new room, all its cells will be discovered. It's a feature of some metroidvania games, and it's used by default in [[Modern Map extension|Modern-Map]]. In the future this might be moved to Map Theme.
 - **Custom Element Script:** script defining available custom elements. See [Custom Element Script section](#custom-element-script) for more details.
 
 ## Validation
