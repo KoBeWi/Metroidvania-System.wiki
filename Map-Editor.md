@@ -15,7 +15,14 @@ It's important to note that the map is divided into layers. Using them is option
 
 ![](Media/EditorLayers.gif)
 
-You can change current layer either on the side-bar or using <kbd>Q</kbd>/<kbd>E</kbd> keys (physical). You can pan the map view using <kbd>Middle Mouse Button</kbd>; the Recenter View button on the sidebar moves you to `(0, 0)` in case you get lost (the canvas is infinite). In the top-left corner of the map view you can see the coordinates of the hovered cell.
+You can change current layer either on the side-bar, using <kbd>Q</kbd>/<kbd>E</kbd> keys (physical). Layers can be changed via dropdown, but only named layers can be selected this way. Double click a layer to edits its name.
+
+![](Media/EditorLayerNames.gif)
+
+> [!NOTE]
+> Named layers can be accessed in code by using `MetSys.get_layer_by_name()`.
+
+You can pan the map view using <kbd>Middle Mouse Button</kbd>; the Recenter View button on the sidebar moves you to `(0, 0)` in case you get lost (the canvas is infinite). In the top-left corner of the map view you can see the coordinates of the hovered cell.
 
 There is also a zoom feature. It's very basic and simply scales the map view, but it's useful if you have high display resolution and find the map too small.
 
