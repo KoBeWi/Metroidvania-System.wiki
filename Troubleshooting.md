@@ -2,7 +2,7 @@
 
 Sometimes it might happen that neighboring rooms, even though they appear properly aligned on map, don't align in-game and cause problems when going between rooms.
 
-The issue is apparent when you look [[at adjacent room previews|Godot-Editor-Integration#Room-Instance-(editor)]]:
+The issue is apparent when you look [[at adjacent room previews|Godot-Editor-Integration#Room-Instance-editor]]:
 
 ![](Media/TroubleshootingMisalign.png)
 
