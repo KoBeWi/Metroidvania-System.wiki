@@ -1,6 +1,6 @@
 MetSys comes with some features that enhance editing scenes.
 
-### Room Instance (editor)
+## Room Instance (editor)
 
 The base bridge between MetSys and your game is RoomInstance node. You can find it in `addons/MetroidvaniaSystem/Nodes` folder. In editor it draws room boundaries and allows switching to neighboring scenes. You can put this node anywhere in the scene, but keep in mind that the position affects where the bounds are drawn. You should add RoomInstance to every room with assigned scene.
 

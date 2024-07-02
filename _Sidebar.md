@@ -1,6 +1,7 @@
 [[Home|Home]]
 
-[[Quick Start|Quick-Start]]
+- [[Quick Start|Quick-Start]]
+- [[Troubleshooting|Troubleshooting]]
 
 ### Editor Guide
 
