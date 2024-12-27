@@ -48,7 +48,7 @@ Corners draw at the connection point of borders and will overlap the border text
 - **Outer Corner:** The texture that draws at the outer bounds of the room, oriented to bottom-right.
 - **Inner Corner:** This texture only appears in concave (non-rectangle) rooms and draws at the corners inside the room, oriented to bottom-right.
 
-When using shared borders mode, the above corner textures are instead replaced by this set. The coloring rules are a bit different - if multiple borders meet at the same corner, the resulting color will favor custom colors instead of the default one. You can assign a single texture to all corners, which will simplify the drawing rules.
+When using shared borders mode, the above corner textures are instead replaced by this set. The coloring rules are a bit different - if multiple borders meet at the same corner, the resulting color will favor custom colors instead of the default one. You can assign the same texture to all fields or leave them empty.
 
 - **U Corner:** Corner of a single border that divides a U-shaped room.
 - **L Corner:** Corner of 2 perpendicular borders.

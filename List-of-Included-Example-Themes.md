@@ -21,6 +21,11 @@ Inspired by ENDER MAGNOLIA: Bloom in the Mist. Note that this theme is intended 
 
 Original (and default) theme created for MetSys. Rectangular cells, customizes every available element of the theme to look fancy. Has a few random symbols. Player location is a rotating symbol that shows exact position. Symbols appear in mapped rooms, but not passages.
 
+## Kenney
+![](Media/ThemeKenney.png)
+
+Style F from [Kenney's Minimap Pack](https://kenney.nl/assets/minimap-pack). It does not look 1:1 like the original, because the way it was designed is not fully compatible with MetSys. It's a shared border theme with no corner textures. Has a few symbols and one extra border. Player location is Kenney's logo. Passages and symbols are hidden in mapped rooms. You can use this theme as a reference for adding other styles from that pack.
+
 ## MF
 ![](Media/ThemeMF.png)
 
