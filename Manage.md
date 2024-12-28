@@ -11,6 +11,7 @@ Selecting "General Settings" option will open the MetSys settings file in the in
 General Settings are a configuration file for MetSys plugin in your project.
 - **Theme:** The map theme of your project. It determines how map cells are drawn. See [[Map Theme section|Theme-Properties]] for more details.
 - **Map Root Folder:** The location of your world's scenes (see [[scene assign||Map-Editor#Scene-Assign-Mode]]). All scenes you want to assign to your rooms need to be inside this directory or its subdirectories. `MapData.txt`, which stores the map information, is also located in this folder.
+- **Map Extents:** Size of the map drawn in the editor, in both directions (e.g. extents of 100 is a 200x200 map). Cells beyond this value will not be drawn. Adjust this to your needs, but keep in mind that big values will cause editor slowdowns or instability. This is planned to be improved in the future.
 - **Scene Template:** Scene created when using Create New Scene button in [[Scene Assign Mode|Map_editor#Scene-Assign-Mode]]. If empty, a default scene with Room Instance node will be created. You can use it to customize new map scenes for your project needs.
 - **In Game Cell Size:** The size of one cell of a room as it appears in game (not on map). It affects how [[exact player position|Basic-Map-Features#Tracking-Player-Position]] is displayed on map and also affects camera bounds (if adjusted).
 - **Discover Whole Rooms:** If enabled, when entering a new room, all its cells will be discovered. It's a feature of some metroidvania games, and it's used by default in [[Modern Map extension|Modern-Map]]. In the future this might be moved to Map Theme.
@@ -80,19 +81,25 @@ Using the Reset Database Theme button you can restore the original colors. Note 
 
 Custom Element script is responsible for registering and drawing custom map elements, like elevators, area labels, etc. It must be a `@tool` script that extends `MetroidvaniaSystem.CustomElementManager`. The elements are registered in the constructor (`_init()`) using `register_element(element_name: String, callback: Callable)` (e.g. `register_element("label", draw_label)`). Once you define the list of elements and add the script in [General Settings](#general-settings) (make sure to use the "Refresh Custom Elements" option after adding script or elements), you can place the elements in [[Custom Elements mode in the map editor|Map-Editor#Custom-Elements-Mode]].
 
-For elements to draw on the in-game map, you need to call `MetSys.draw_custom_elements()`, which will automatically draw relevant elements using their callbacks (note that this only applies to your in-game implementation, as the MetSys Database calls this method already in Map Editor and Map Viewer). The callback is as follows: `func function_name(canvas_item: CanvasItem, coords: Vector3i, pos: Vector2, size: Vector2, data: String)`.
+When using Minimap or MapView, the custom elements will be drawn automatically by using their specified callbacks. The callback is as follows: `func function_name(canvas_item: CanvasItem, coords: Vector3i, pos: Vector2, size: Vector2, data: String)`.
 - `function_name`: You need to provide this name to the `register_callback()`.
-- `canvas_item`: The CanvasItem node that will draw the element.
+- `canvas_item`: The RID of CanvasItem that will draw the element; provide it to the draw methods.
 - `coords`: Cell coordinates on the world map.
 - `pos`: Position of the top-left corner of the element, in pixels.
 - `size`: Size of the element's rectangle, in pixels.
 - `data`: The data string provided when creating the element.
 
-Using these arguments, you need to draw your element using any available custom drawing method. For example:
+Using these arguments, you need to draw your element using custom drawing methods from RenderingServer. For example:
 ```GDScript
-canvas_item.draw_texture(preload("res://icon.svg"), pos)
+var texture := preload("res://icon.svg")
+RenderingServer.canvas_item_add_texture_rect(canvas_item, Rect2(pos, texture.get_rid()), texture.get_rid(), false)
 ```
-Note that all elements within the visible area are drawn regardless if they are discovered or not. You need to manually check if the cell occupied by element (or any related cell you want to consider) was discovered, using `MetSys.is_cell_discovered(coords)`.
+Some classes, like Texture2D or Font, provide their own draw methods that will call RenderingServer methods under the hood, thus this code can be simplified to:
+```GDScript
+var texture := preload("res://icon.svg")
+texture.draw_rect(canvas_item, Rect2(pos, texture.get_rid()), false)
+```
+Note that all elements that overlap the visible area are drawn regardless if they are discovered or not. You need to manually check if the cell occupied by element (or any related cell you want to consider) was discovered, using `MetSys.is_cell_discovered(coords)`.
 
 ## Other options
 

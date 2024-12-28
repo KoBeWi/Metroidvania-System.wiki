@@ -5,32 +5,21 @@ In-game map is an important feature of most metroidvania games. MetSys comes wit
 > [!NOTE]
 > This feature is covered by [[Minimap component|Other-Components#Minimap]] of the project template.
 
-Usually the in-game map is drawn in forms of minimap and a full map on a separate screen. MetSys drawing methods are basic enough to cover any use-case.
-The basic way to draw map is using `MetSys.draw_cell()` method. It takes several arguments:
-- `canvas_item`: The CanvasItem that will do the drawing (e.g. your minimap panel).
-- `offset`: Drawing offset of the cell, in map coordinates. E.g. `(1, 1)` will offset cell the cell by `MetSyS.CELL_SIZE` (size of a map cell in pixels).
-- `coords`: Coordinates of map cell to be drawn. Usually `offset` and `coords` need to be somewhat in sync.
-- `skip_empty` (optional): If `true`, empty cell texture as defined in [[Map Theme|Theme-Properties#Main-Properties]] will not be drawn. Has no effect if empty texture is not set.
-- `use_save_data` (optional): If `true`, runtime save data will be used to draw the rooms (i.e. discovered cells, overrides etc.).
+Usually the in-game map is drawn in forms of minimap and a full map on a separate screen. MetSys provides a special class that manages drawing a portion of the map. It's optimized using RenderingServer methods. The aformementioned Minimap is higher level and easier to use; usually it should be sufficient.
 
-Example call for drawing a 3x3 minimap would be:
-```GDScript
-for x in range(-1, 2):
-	for y in range(-1, 2):
-		MetSys.draw_cell(self, Vector2i(x + 1, y + 1), Vector3i(current_cell.x + x, current_cell.y + y, MetSys.current_layer))
-```
-We iterate `x` on range `(-1, 1)` inclusive and `y` on `(-1, 1)`. We use `x` and `y` for the offset, but since they can be negative, we need to add `1` (otherwise the offset would be negative and the cells would be drawn beyond the top-left corner of our CanvasItem).
-The `coords` are `Vector3i`, because it's base coords + layer. The `current_cell` can be obtained in multiple ways. The easiest one is using `MetSys.get_current_coords()`, which returns the whole `Vector3i`. Alternative is connecting to `MetSys.cell_changed` signal (see the [section below](#tracking-player-position)). Then we add `x` and `y` to the vector to draw adjacent cells.
+`MetSys.make_map_view()` creates an instance of MapView class, which does the drawing. The method takes few arguments:
+- `parent_item`: The CanvasItem node that will be parent of the map.
+- `begin`: Top-left corner of the displayed map area.
+- `size`: Size of the displayed map area.
+- `layer`: Layer that the map will show initially.
 
-![](Media/GameMinimap.png)
+`begin`, `layer` and `size` can be changed afterwards, these are only initial values necessary to display something.
 
-If your map theme has enabled shared borders, you need to call `MetSys.draw_shared_borders()` after you finish drawing your map. And if you use custom elements, you need to use `MetSys.draw_custom_elements()`, which also takes a few arguments:
-- `canvas_item`: The CanvasItem that will draw the elements (can be the same as before).
-- `rect`: The coordinate range to draw the elements. In case of the 3x3 minimap it would be `Rect2i(current_coords - (1, 1), (3, 3))`.
-- `drawing_offset` (optional): Offset of the elements, in map coordinates.
-- `layer` (optional): The layer of elements to draw. Defaults to the current layer.
+MapView is a RefCounted object, so it will be gone if you lose all references. It does not update by itself, you have to update it using the provided `update_` and `move_` methods. The former (`update_cell()`, `update_rect()` and `update_all()`) will redraw the specified cells, in case the map has changed (by discovering or adding overrides etc.), while the latter (`move()` and `move_to()`) will change coordinates of the displayed cells. The easiest way to use it is connecting `MetSys.map_updated` to `update_all()` and `MetSys.cell_changed` to `move_to()`.
 
-Drawing map is a complex operation and might be tricky to use for the first time. But it will draw cells accurately, as defined in the theme, while taking in consideration all symbols and whether the cells are discovered or not. You can draw any cells of your world anywhere on the screen, as the system is very flexible. Note however that it's expensive, so make sure that your map does not redraw unnecessarily (especially when using shared borders). To redraw efficiently, take advantage of `MetSys.map_updated` signal and, in case of a minimap, also `MetSys.cell_changed`.
+To move the drawn map, you need to move the parent canvas item, as there is no built-in offset. The MapView has `visible` property though, which can be useful for managing multiple layers. Note that MapView may use higher z-indexes for drawing some elements. If you want to add custom overlay over the map, it needs to have z-index of 4 or more (relative to base CanvasItem), to make sure it's on top.
+
+If you used older versions of MetSys, you might remember `draw_cell()` method. It's gone. The new MapView object automatically takes care of drawing shared borders and custom elements and is much faster, at a cost of a bit of flexibility (you can't easily draw cells arbitrarily anywhere, but it's not useful anyway).
 
 ## Tracking Player Position
 
