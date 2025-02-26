@@ -81,3 +81,8 @@ The project is a little metroidvania game. The target is to collect 6 orbs and r
 - [[Main Elements|Main-Elements]]
 - [[Specific Rooms|Specific-Rooms]]
 - [[Custom Runner Integration|Custom-Runner-Integration]]
+
+## Other
+
+- [[Community|Community]]
+- [[Translations|Translations]]

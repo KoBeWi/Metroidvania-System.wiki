@@ -2,6 +2,8 @@
 
 - [[Quick Start|Quick-Start]]
 - [[Troubleshooting|Troubleshooting]]
+- [[Community|Community]]
+- [[Translations|Translations]]
 
 ### Editor Guide
 
