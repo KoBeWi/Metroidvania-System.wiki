@@ -45,3 +45,7 @@ A cell may have assigned any number of markers, out of the markers defined in ma
 Cells on the map can be in 3 states: undiscovered, mapped and explored. Undiscovered rooms don't draw at all, explored rooms draw with the default style. Mapped rooms draw with an alternate style and rules that can be specified in the [[map theme|Theme-Properties]]. You can manually discover cells using `MetSys.discover_cell()` or you can discover a group of cells (e.g. when picking up a map item) by using `MetSys.discover_cell_group()`. Cell groups can be defined in the [[editor|Map-Editor#cell-group-mode]]. Discovering a cell emits `MetSys.map_updated` signal.
 
 You can use `is_cell_discovered()` to check if a cell is discovered and `get_explored_ratio()` to get ratio of explored cells vs all cells.
+
+## Groups and layers
+
+You can use `MetSys.get_cell_groups()` to get all groups assigned to a cell. This allows to use groups to e.g. denote different locations. If you assigned a name to a group, you can use `MetSys.get_group_name()` to get name of a group. Likewise, if you have a named layer, you can get layer name from its ID (usually `z` component of coordinates) by using `MetSys.get_layer_name()`. For reverse operation there is `get_group_by_name()` and `get_layer_by_name()`.

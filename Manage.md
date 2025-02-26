@@ -15,6 +15,7 @@ General Settings are a configuration file for MetSys plugin in your project.
 - **Scene Template:** Scene created when using Create New Scene button in [[Scene Assign Mode|Map_editor#Scene-Assign-Mode]]. If empty, a default scene with Room Instance node will be created. You can use it to customize new map scenes for your project needs.
 - **In Game Cell Size:** The size of one cell of a room as it appears in game (not on map). It affects how [[exact player position|Basic-Map-Features#Tracking-Player-Position]] is displayed on map and also affects camera bounds (if adjusted).
 - **Discover Whole Rooms:** If enabled, when entering a new room, all its cells will be discovered. It's a feature of some metroidvania games, and it's used by default in [[Modern Map extension|Modern-Map]]. In the future this might be moved to Map Theme.
+- **Cache Group Reverse Lookup:** Enables caching of overlapping groups for each cell. The cache is kept in auxiliary Dictionary, and can take quite a bit of memory if you have many cells with groups, but it makes group lookup much faster. You can disable it if you don't plan to use `get_cell_groups()`.
 - **Custom Element Script:** script defining available custom elements. See [Custom Element Script section](#custom-element-script) for more details.
 
 ## Validation

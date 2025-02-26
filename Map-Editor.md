@@ -62,6 +62,8 @@ Mode that allows assigning groups to cells. Select group ID on the sidebar, use 
 
 ![](Media/EditorCellGroup.gif)
 
+Cell groups can be named just like layers and accessed with equivalent `MetSys.get_group_by_name()` method. See [[Groups and layers|Basic-Map-Features#Groups-And-Layers]] for more info and usage.
+
 ## Border Type Mode
 
 Mode that allows changing room's borders. There are 2 default border types: wall and passage. More border types can be registered in the [[theme|Theme-Properties#Border-Textures]]. They can be doors, special barriers or narrow passages, anything. A cell's edge will be highlighted when hovering near it with the cursor. You can pick a border type from the sidebar list or by <kbd>Ctrl</kbd>+Clicking a border. Draw borders using <kbd>LMB</kbd>, remove (reset to wall) with <kbd>RMB</kbd>. You can hold and drag to draw multiple borders; useful when you want to draw them at both sides of an edge. Also holding <kbd>Shift</kbd> will set the borders for the whole room.
