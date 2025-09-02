@@ -4,7 +4,9 @@ To start the sample project, simply unzip it and open `project.godot` in Godot e
 
 ## Creating new project
 
-After adding the plugin and enabling it, a file called `MetSysSettings.tres` will appear in your project. It contains settings for the plugin. You can move it to any directory, but you should modify `addons/metroidvania_system/settings_file` *project setting* to point to the new path (make sure to enable Advanced Settings to see it). Next thing to do is edit the settings file and customize all the fields (see [[here|Manage#general-settings]] for more info). The most important one is `map_root_folder`, which defines where will your map scenes go. This is also the location of your `MapData.txt` file, which stores the world layout.
+You can add MetSys to a new or an existing project. Simply copy the `addons/` folder from MetSys repository to your project (so you should end up with `res://addons/MetroidvaniaSystem`). Do not copy other files from MetSys archive, they are only relevant to sample project (except Extension, see [[extensions section|Home#Extensions]]).
+
+After adding the plugin and enabling it in project settings, a file called `MetSysSettings.tres` will appear in your project. It contains settings for the plugin. You can move it to any directory, but you should modify `addons/metroidvania_system/settings_file` *project setting* to point to the new path (make sure to enable Advanced Settings to see it). Next thing to do is edit the settings file and customize all the fields (see [[here|Manage#general-settings]] for more info). The most important one is `map_root_folder`, which defines where will your map scenes go. This is also the location of your `MapData.txt` file, which stores the world layout.
 
 Create your map layout in the Map Editor and assign the scenes from your map folder. Every room should have instance of `RoomInstance.tscn` scene to properly tie it to the system. When you start your game in such scene, MetSys will automatically detect which room you are in and the position tracking will handle the rest. To draw the map use `MapView` class. See [[here|Basic-Map-Features#Drawing-the-Map]] for more info.
 
