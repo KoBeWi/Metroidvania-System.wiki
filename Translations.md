@@ -12,6 +12,7 @@ Currently supported languages are:
 - Swedish
 - Japanese
 - Simplified Chinese
+- Spanish
 
 ## Adding new languages
 
