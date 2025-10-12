@@ -21,3 +21,23 @@ While MetSys tries to keep the previews up-to-date, if they get outdated for any
 ![](Media/EditorAdjacentPreviews.png)
 
 Rooms are considered connected if there is a non-wall border at either side.
+
+## Room Link
+
+Inspector helper for referencing scenes. To enable it, export your variable with `@export_file("room_link")`, e.g.
+```GDScript
+@export_file("room_link") var target_map: String
+```
+![](Media/EditorRoomLink.png)
+
+Clicking either button will open a file dialog that lets you pick a target scene. Once you select one, the main button changes to scene link.
+
+![](Media/EditorSceneLink.png)
+
+Clicking it will open the linked scene. You can still change the scene using the file pick button, or using drag and drop.
+
+If the scene is not found, the main button becomes disabled.
+
+![](Media/EditorInvalidLink.png)
+
+Internally, the linked scene is stored as UID, so you can freely rename or move the referenced file. The value of the link variable can be directly used in `load_room()` method.
