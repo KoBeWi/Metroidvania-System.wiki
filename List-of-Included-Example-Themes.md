@@ -19,7 +19,12 @@ Inspired by ENDER MAGNOLIA: Bloom in the Mist. Note that this theme is intended 
 ## Exquisite
 ![](Media/ThemeExquisite.png)
 
-Original (and default) theme created for MetSys. Rectangular cells, customizes every available element of the theme to look fancy. Has a few random symbols. Player location is a rotating symbol that shows exact position. Symbols appear in mapped rooms, but not passages.
+Original (and default) theme created for MetSys. Rectangular cells, customizes every available element of the theme to look fancy. Has a few random symbols. Player location is a rotating symbol that shows exact position. Mapped rooms show symbols, but not passages.
+
+## Fuzzy
+![](Media/ThemeFuzzy.png)
+
+Original theme created for MetSys. Its distrinct features are irregular borders and patterned background and cells. It includes a few symbols and unique half-walls. Player location is kind of a pulsating crosshair. Mapped rooms display passages, but not center nor symbols.
 
 ## Kenney
 ![](Media/ThemeKenney.png)
