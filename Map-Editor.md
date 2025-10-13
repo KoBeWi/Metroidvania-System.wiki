@@ -78,7 +78,7 @@ Border colors can be changed separately from the cell color. The process is the 
 
 ## Scene Assign Mode
 
-This mode allows to assign scenes to rooms on the map. The scenes are used in the editor in the Map Viewer and at runtime for room transitions. MetSys will automatically detect enclosed rooms; click one to open a file dialog that lets you choose a scene. Only scenes from the [[designated scene directory|Manage#General-Settings]] can be selected. Rooms with scenes assigned are highlighted and hovering them will display the assigned scene name in the top-left.
+This mode allows to assign scenes to rooms on the map. The scenes are used in the editor in the Map Viewer and at runtime for room transitions. MetSys will automatically detect enclosed rooms; click one to open a file dialog that lets you choose a scene. You can assign any scene to a room; the editor will automatically remember last used directory when picking a scene. Rooms with scenes assigned are highlighted and hovering them will display the assigned scene name in the top-left.
 
 ![](Media/EditorSceneAssign.gif)
 
@@ -96,11 +96,7 @@ Clicking it will open a dialog similar to Godot's own scene creation dialog:
 
 You can configure scene name and root node name here (by default the root is called Map). The created scene is always Node2D, and a [[RoomInstance|Godot-Editor-Integration#room-instance-editor]] is added automatically.
 
-By default the scenes are assigned by "room name", i.e. scene path relative to map root folder, but MetSys supports scene assign via UID. Using UID allows to rename and move the scene file without breaking references and it's transparent to the user for the most part. To assign UID, simply enable this checkbox:
-
-![](Media/EditorAssignUID.png)
-
-When a scene has UID assigned, it will display differently in the tooltip:
+Scenes are assigned using their UID. This allows to put them anywhere in the project, and renaming or moving the scene file does not break references. The UID and scene name will display in the tooltip:
 
 ![](Media/EditorUID.png)
 

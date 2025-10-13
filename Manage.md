@@ -10,13 +10,13 @@ Selecting "General Settings" option will open the MetSys settings file in the in
 
 General Settings are a configuration file for MetSys plugin in your project.
 - **Theme:** The map theme of your project. It determines how map cells are drawn. See [[Map Theme section|Theme-Properties]] for more details.
-- **Map Root Folder:** The location of your world's scenes (see [[scene assign||Map-Editor#Scene-Assign-Mode]]). All scenes you want to assign to your rooms need to be inside this directory or its subdirectories. `MapData.txt`, which stores the map information, is also located in this folder.
+- **Map Data File:** The path to the map data file that contains all information about map structure. By default it's called `MapData.txt`. This file is automatically included when exporting the project. When the data file is changed to a different one, the editor will automatically reload it, allowing to swap between different maps (if you need that for some reason).
 - **Map Extents:** Size of the map drawn in the editor, in both directions (e.g. extents of 100 is a 200x200 map). Cells beyond this value will not be drawn. Adjust this to your needs, but keep in mind that big values will cause editor slowdowns or instability. This is planned to be improved in the future.
 - **Scene Template:** Scene created when using Create New Scene button in [[Scene Assign Mode|Map_editor#Scene-Assign-Mode]]. If empty, a default scene with Room Instance node will be created. You can use it to customize new map scenes for your project needs.
 - **In Game Cell Size:** The size of one cell of a room as it appears in game (not on map). It affects how [[exact player position|Basic-Map-Features#Tracking-Player-Position]] is displayed on map and also affects camera bounds (if adjusted).
 - **Discover Whole Rooms:** If enabled, when entering a new room, all its cells will be discovered. It's a feature of some metroidvania games, and it's used by default in [[Modern Map extension|Modern-Map]]. In the future this might be moved to Map Theme.
 - **Cache Group Reverse Lookup:** Enables caching of overlapping groups for each cell. The cache is kept in auxiliary Dictionary, and can take quite a bit of memory if you have many cells with groups, but it makes group lookup much faster. You can disable it if you don't plan to use `get_cell_groups()`.
-- **Custom Element Script:** script defining available custom elements. See [Custom Element Script section](#custom-element-script) for more details.
+- **Custom Element Script:** The script defining available custom elements. See [Custom Element Script section](#custom-element-script) for more details.
 
 ## Validation
 

@@ -9,7 +9,7 @@ To override a cell you can call `MetSys.get_cell_override()`. The method takes V
 - `set_border_color(idx, value)`: Sets the border color.
 - `set_color(value)`: Sets the cell's center color.
 - `set_symbol(value)`: Sets the cell's symbol. Note that this is separate from [[custom markers|Basic-Map-Features#Markers]].
-- `set_assigned_scene(value)`: Sets the cell's assigned scene. The scene should be full path (with extension) to the scene, without the root folder prefix. E.g. if your `map_root_folder` is `res://Maps` and your map is in `res://Maps/DarkWorld/Desert1.tscn`, you should assign `DarkWorld/Desert1.tscn`. You can also assign an absolute path to the scene, even from `user://`, but then you'll need to add special handling in your code. Note that unlike other functions, assigning scene has effect on all cells in a room, to keep consistency.
+- `set_assigned_scene(value)`: Sets the cell's assigned scene. MetSys expects that scenes are assigned by UID, however you can also assign an absolute path to the scene (even from `user://`), or virtually any string. Note that non-path strings will require special handling in your code. Unlike other functions, assigning a scene has effect on all cells in a room, to keep consistency.
 
 Override can be deleted with `MetSys.remove_cell_override()`, which takes override's coords. The override does not need to exist, so the method is safe to call (unless the cell itself does not exist). Modifying and removing overrides will emit `MetSys.map_updated` signal.
 
