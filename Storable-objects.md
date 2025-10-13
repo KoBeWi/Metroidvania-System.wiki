@@ -33,3 +33,19 @@ The Chest will have ID `Forest/Objects/Chest`. This system ensures that any node
 If your object is not a node, or for some reason you want them to share ID, you can manually assign ID by setting `object_id` metadata, e.g. `object.set_meta(&"object_id", "my_id")`. Another alternative is implementing `_get_object_id()` method in the object (the returned ID will be cached in meta). The meta and method will have priority over the auto-ID. If the ID can't be determined, `get_object_id()` will return empty String.
 
 Another related method is `get_object_coords()`. It works just like `get_object_id()` (including `object_coords` meta and `_get_object_coords()` method), but instead it returns object's coordinates on the world map. You can use it to draw custom ad hoc stuff on the minimap or manually assign object markers. If the provided object is a Node2D, it will return an accurate coordinates. If it's a plain Node, it will return coordinates of the top-left corner of the current room (note that it needs to be inside a scene assigned to some map room). If the coords can't be determined, `Vector3i.MAX` is returned.
+
+## Object ID tools
+
+Object IDs can be accessed from the editor. Select Tools -> MetSys -> Cooy Object ID to Clipboard and it will copy ID of the selected node.
+
+![](Media/EditorCopyID.webp)
+
+This method can also be used from command palette.
+
+![](Media/EditorCopyIDCommand.png)
+
+Note that if you use `_get_object_id()` method, the node needs a tool script to call it.
+
+The obtained ID can be used with `MetSys.is_object_id_stored()` to track collectibles and other elements outside the map, e.g. to display a collectible progress grid.
+
+![](Media/ExampleCollectionGrid.png)
