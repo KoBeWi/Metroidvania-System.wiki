@@ -32,9 +32,9 @@ In this room there is also a small portal. When you enter it, you get teleported
 
 `DiceRoom.tscn` and the related `Junction.tscn` contain the most complex logic in the sample project. Touching the dice inside the Dice Room will generate a couple of procedural rooms and put a collectible into the furthest one of them.
 
-The whole script for generating rooms is in the Dice node. The general idea is that it "generates" and saves scenes, puts them on the map and picks the further room to insert an orb. Check the Dice script for details. The `Junction.tscn` has an orb with a custom ID.
+The whole script for generating rooms is in the Dice node. The general idea is that it generates a virtual grid of connected rooms and puts a collectible in the room furthest from the start. The grid is then translated into map cells and added via MapBuilder. Check the Dice script for details.
 
-Important to remember is that while the MetSys editor works with scene paths relative to the map root directory, when assigning an override you can assign it any absolute path (e.g. from `user://`). Do note that for RoomInstance to work correctly, the path still needs to point to a valid, unique scene resource.
+The generator uses an important trick - the newly created cells don't correspond to real scenes. They are stored as a string containing information about the rooms, i.e. which sides are open and whether there is an orb. The Game will load `Junction.tscn` and setup it according to the scene "path". The logic that handles it is in Game.gd's `_load_map()`.
 
 ## Misc
 
