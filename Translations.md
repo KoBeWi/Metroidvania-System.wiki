@@ -11,7 +11,7 @@ Currently supported languages are:
 - Russian
 - Swedish
 - Japanese
-- Simplified Chinese
+- Simplified/Traditional Chinese
 - German
 - Spanish
 
