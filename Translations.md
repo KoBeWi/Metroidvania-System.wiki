@@ -14,6 +14,7 @@ Currently supported languages are:
 - Simplified/Traditional Chinese
 - German
 - Spanish
+- French
 
 ## Adding new languages
 
