@@ -34,7 +34,19 @@ In this room there is also a small portal. When you enter it, you get teleported
 
 The whole script for generating rooms is in the Dice node. The general idea is that it generates a virtual grid of connected rooms and puts a collectible in the room furthest from the start. The grid is then translated into map cells and added via MapBuilder. Check the Dice script for details.
 
-The generator uses an important trick - the newly created cells don't correspond to real scenes. They are stored as a string containing information about the rooms, i.e. which sides are open and whether there is an orb. The Game will load `Junction.tscn` and setup it according to the scene "path". The logic that handles it is in Game.gd's `_load_map()`.
+The generator uses an important trick - the newly created cells don't correspond to real scenes. They are stored as a string containing information about the rooms, i.e. which sides are open and whether there is an orb. The Game will load `Junction.tscn` and setup it according to the scene "path". The logic that handles it is in Game.gd's `_load_room()`.
+
+## Loop Room - rooms looping in unexpected ways
+
+`LoopRoom1.tscn`, `LoopRoom2.tscn` and `LoopRoom3.tscn` are examples how to make confusing room transitions. When going between rooms you may go to a different room than expected or get looped back to the same room.
+
+The main logic is handled by `LoopScript.gd`, which should be attached to Area2D. When player is inside the area, going outside the room will cause the loop to take effect. There script can work in 2 modes:
+- Teleport: When the player goes outside the map (i.e. is not in any cell when looping).
+- Replace: When the player goes to another different room.
+
+The loop script will teleport the player, similar to portals, but the logic is a bit different depending on the mode. The player's position also needs to be adjusted manually.
+
+Note that the example looping behavior is not perfect, because looping to the same room may load it again and discover parts of map that technically weren't visited. Ironing it out requires changes to the main MetSys script.
 
 ## Misc
 

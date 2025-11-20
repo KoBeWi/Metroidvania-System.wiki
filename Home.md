@@ -74,7 +74,7 @@ Map Theme defines the appearance of your map. The theme is a custom resource cla
 
 This section describes the features of the included sample project and where to find them. You can find more details in the code comments. The sample project itself is located in `SampleProject` folder of the MetSys repository (not the addon folder).
 
-The project is a little metroidvania game. The target is to collect 6 orbs and reach the ending point. The world is composed of 3 layers and in different rooms it shows various system's capabilities.
+The project is a little metroidvania game. The target is to collect enough orbs and reach the ending point. The world is composed of 3 layers and in different rooms it shows various system's capabilities.
 
 **DISCLAIMER:** The sample project is not by any means a legit game. It's full of hacks and questionable solutions. The point is to show an example integration with the MetSys, not how to make a good project. As a Godot contributor would say - TIWAGOS.
 
